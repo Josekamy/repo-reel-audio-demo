@@ -1,0 +1,10 @@
+{
+  "name": "repo-reel-audio-demo",
+  "version": "1.0.0",
+  "description": "Demo de RepoReel con sonido",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {}
+}
